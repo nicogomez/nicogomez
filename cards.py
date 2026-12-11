@@ -31,7 +31,7 @@ LINKS = [  # (file, label, extra, primary)
     ('btn-linkedin', 'LinkedIn', '', True),
     ('btn-site', 'smiling-boy.com', '', False),
     ('btn-medium', 'Medium', '', False),
-    ('btn-x', 'X', '@nikopython', False),
+    ('btn-leetcode', 'LeetCode', '', False),
     ('btn-email', 'Email', '', False),
 ]
 
@@ -180,7 +180,7 @@ def esc(text):
 
 def font_face(key, text):
     if (key, text) not in _faces:
-        font = TTFont(FONT_FILES[key])
+        font = TTFont(FONT_FILES[key], recalcTimestamp=False)  # same input, same bytes: no noise in git diffs
         subsetter = subset.Subsetter(subset.Options(flavor='woff2', layout_features=['kern', 'liga', 'calt']))
         subsetter.populate(text=text)
         subsetter.subset(font)

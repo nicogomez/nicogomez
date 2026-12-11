@@ -4,7 +4,7 @@
   <a href="https://www.linkedin.com/in/nico-gomez/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/btn-linkedin.svg"><img src="cards/light/btn-linkedin.svg" height="40" alt="LinkedIn"></picture></a>
   <a href="https://smiling-boy.com"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/btn-site.svg"><img src="cards/light/btn-site.svg" height="40" alt="smiling-boy.com"></picture></a>
   <a href="https://medium.com/@nicolasdanielgomez"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/btn-medium.svg"><img src="cards/light/btn-medium.svg" height="40" alt="Medium"></picture></a>
-  <a href="https://twitter.com/nikopython"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/btn-x.svg"><img src="cards/light/btn-x.svg" height="40" alt="X @nikopython"></picture></a>
+  <a href="https://leetcode.com/u/nicolasdanielgomez/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/btn-leetcode.svg"><img src="cards/light/btn-leetcode.svg" height="40" alt="LeetCode"></picture></a>
   <a href="mailto:nicolasdanielgomez@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/btn-email.svg"><img src="cards/light/btn-email.svg" height="40" alt="Email"></picture></a>
 </p>
 
